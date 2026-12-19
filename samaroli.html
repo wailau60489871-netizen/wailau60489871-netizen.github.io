@@ -8,15 +8,15 @@
 <style>
 
 :root{
---bg:#1c1a00;
---panel:rgba(40,38,5,0.82);
---panel-border:rgba(142,135,53,0.35);
---text:#f3f0e6;
---muted:#c8c1a3;
---line:rgba(255,255,255,0.35);
+--bg:#ffffff;
+--panel:#ffffff;
+--panel-border:rgba(0,0,0,0.12);
+--text:#1a1a1a;
+--muted:#555555;
+--line:rgba(0,0,0,0.15);
 --menu-bg:rgba(8,8,8,0.96);
---button-bg:rgba(255,255,255,0.06);
---button-border:rgba(255,255,255,0.24);
+--button-bg:rgba(0,0,0,0.04);
+--button-border:rgba(0,0,0,0.24);
 
 --mobile-header-h:74px;
 --mobile-max-width:430px;
@@ -39,9 +39,7 @@ font-family:Arial, Helvetica, sans-serif;
 
 body{
 min-height:100vh;
-background:
-linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.72)),
-url("assets/hero-studio.png") center center / cover no-repeat fixed;
+background:var(--bg);
 }
 
 a{
@@ -65,8 +63,8 @@ display:block;
 }
 
 .frame{
-background:rgba(40,38,5,0.82);
-border:1px solid rgba(142,135,53,0.35);
+background:var(--panel);
+border:1px solid var(--panel-border);
 padding:22px 22px 34px;
 position:relative;
 }
@@ -90,12 +88,12 @@ display:flex;
 gap:32px;
 align-items:center;
 font-weight:700;
-color:var(--muted);
+color:#c8c1a3;
 font-size:18px;
 }
 
 .nav a:hover{
-color:var(--text);
+color:#ffffff;
 }
 
 .dropdown{
@@ -121,16 +119,20 @@ display:block;
 .dropdown-menu a{
 display:block;
 padding:7px 0;
-color:var(--muted);
+color:#c8c1a3;
 font-size:17px;
 font-weight:700;
+}
+
+.dropdown-menu a:hover{
+color:#ffffff;
 }
 
 /* HERO */
 
 .hero{
 margin:0 -22px 0 -22px;
-border-bottom:1px solid rgba(255,255,255,.08);
+border-bottom:1px solid rgba(0,0,0,.08);
 }
 
 .hero-image{
@@ -144,6 +146,7 @@ position:absolute;
 left:60px;
 bottom:48px;
 max-width:420px;
+color:#f3f0e6;
 }
 
 .hero-title{
@@ -151,16 +154,19 @@ font-size:62px;
 line-height:.95;
 font-weight:700;
 margin-bottom:8px;
+color:#f3f0e6;
 }
 
 .hero-subtitle{
 font-size:22px;
 margin-bottom:18px;
+color:#f3f0e6;
 }
 
 .hero-meta{
 font-size:13px;
 line-height:1.7;
+color:#e5dfd0;
 }
 
 /* MOBILE STRUCTURE */
@@ -170,19 +176,19 @@ display:none;
 width:100%;
 max-width:100%;
 overflow:hidden;
-background:#000;
+background:#ffffff;
 }
 
 .mobile-shell{
 width:100%;
 max-width:var(--mobile-max-width);
 margin:0 auto;
-background:#000;
+background:#ffffff;
 min-height:100vh;
 position:relative;
 }
 
-/* MOBILE HEADER (INDEX COPY) */
+/* MOBILE HEADER */
 .mobile-header{
 position:fixed;
 top:0;
@@ -209,8 +215,6 @@ transition:opacity .25s ease;
 z-index:9997;
 }
 
-
-
 .mobile-menu-panel{
 position:fixed;
 top:var(--mobile-header-h);
@@ -235,7 +239,6 @@ transform:translateX(0);
 visibility:visible;
 pointer-events:auto;
 }
-
 
 .mobile-logo{
 width:50px;
@@ -271,7 +274,7 @@ position:absolute;
 left:0;
 width:100%;
 height:2.5px;
-background:#9f9a67;
+background:#ffffff;
 border-radius:2px;
 transition:transform .25s ease, opacity .25s ease, top .25s ease;
 }
@@ -299,12 +302,9 @@ opacity:1;
 pointer-events:auto;
 }
 
-
-
-
-
 .mobile-menu-panel a{
 display:block;
+color:#f3f0e6;
 font-size:28px;
 font-weight:700;
 padding:14px 0;
@@ -313,7 +313,7 @@ border-bottom:1px solid rgba(255,255,255,0.08);
 
 @media (max-width:768px){
 
-body{background:#000;}
+body{background:#ffffff;}
 
 .desktop-page{display:none;}
 
@@ -393,8 +393,8 @@ Role: Lead Designer — Packaging & Brand Rollout
 </section>
 <section id="challenge" style="padding:36px 0 28px; width:910px; margin:0 auto;">
   <div style="max-width:860px; margin:0 auto; text-align:left;">
-    <h2 style="font-size:34px; line-height:1.02; font-weight:700; margin-bottom:16px;">The Challenge</h2>
-    <div style="color:var(--text); font-size:15px; line-height:1.58;">
+    <h2 style="font-size:34px; line-height:1.02; font-weight:700; margin-bottom:16px; color:#1a1a1a;">The Challenge</h2>
+    <div style="color:var(--muted); font-size:15px; line-height:1.58;">
       Refined and systemised the label structure to improve hierarchy, scalability and production consistency, while preserving Samaroli’s heritage aesthetic.
       <ul style="margin:14px 0 0 18px;">
         <li style="margin:6px 0;">Maintaining brand legacy while appealing to a modern audience.</li>
@@ -412,11 +412,11 @@ Role: Lead Designer — Packaging & Brand Rollout
 <section id="role" style="padding:36px 0 30px; width:910px; margin:0 auto;">
   <div style="display:grid; grid-template-columns:260px 1fr; gap:46px; align-items:start; width:910px; margin:0 auto;">
     <div>
-      <h2 style="font-size:44px; line-height:1; margin:0;">My Role</h2>
+      <h2 style="font-size:44px; line-height:1; margin:0; color:#1a1a1a;">My Role</h2>
     </div>
 
-    <div style="border:1.5px solid rgba(255,255,255,.58); border-radius:12px; padding:18px 24px 16px;">
-      <ul style="list-style:none; color:var(--text); font-size:14px; line-height:1.9; text-align:left;">
+    <div style="border:1.5px solid rgba(0,0,0,.2); border-radius:12px; padding:18px 24px 16px;">
+      <ul style="list-style:none; color:var(--muted); font-size:14px; line-height:1.9; text-align:left;">
         <li style="position:relative; padding-left:14px;">Led the refinement and development of Samaroli’s label system.</li>
         <li style="position:relative; padding-left:14px;">Developed a scalable packaging framework across multiple releases.</li>
         <li style="position:relative; padding-left:14px;">Directed typography, layout and visual hierarchy decisions.</li>
@@ -428,31 +428,31 @@ Role: Lead Designer — Packaging & Brand Rollout
   </div>
 </section>
 
-<section style="width:910px; margin:0 auto; border-top:1px solid rgba(255,255,255,.5);"></section>
+<section style="width:910px; margin:0 auto; border-top:1px solid rgba(0,0,0,.15);"></section>
 
 <section id="label" style="padding:52px 0 40px; width:950px; margin:0 auto;">
   <div style="display:grid; grid-template-columns:1fr 455px; gap:34px; align-items:start; width:950px; margin:0 auto;">
     <div>
-      <h2 style="font-size:42px; line-height:1.02; margin:0 0 28px 0;">Label System Development</h2>
+      <h2 style="font-size:42px; line-height:1.02; margin:0 0 28px 0; color:#1a1a1a;">Label System Development</h2>
 
-      <h3 style="font-size:22px; line-height:1.2; margin:0 0 14px 0;">Label System Development</h3>
+      <h3 style="font-size:22px; line-height:1.2; margin:0 0 14px 0; color:#1a1a1a;">Label System Development</h3>
 
-      <p style="color:var(--text); font-size:17px; line-height:1.5; max-width:520px; margin:0 0 28px 0;">
+      <p style="color:var(--muted); font-size:17px; line-height:1.5; max-width:520px; margin:0 0 28px 0;">
         A structured and scalable label framework was developed to ensure consistency across multiple Samaroli releases while allowing illustration and narrative variation.
       </p>
 
-      <div style="border:1.5px solid rgba(255,255,255,.55); border-radius:12px; padding:20px 20px 18px; margin-bottom:16px;">
-        <h4 style="font-size:19px; line-height:1.2; margin:0 0 14px 0;">Core Label Structure</h4>
-        <ul style="margin:0; padding-left:18px; color:var(--text); font-size:14px; line-height:1.65;">
+      <div style="border:1.5px solid rgba(0,0,0,.2); border-radius:12px; padding:20px 20px 18px; margin-bottom:16px;">
+        <h4 style="font-size:19px; line-height:1.2; margin:0 0 14px 0; color:#1a1a1a;">Core Label Structure</h4>
+        <ul style="margin:0; padding-left:18px; color:var(--muted); font-size:14px; line-height:1.65;">
           <li>Defined clear hierarchy between brand, release and technical information</li>
           <li>Established a repeatable grid structure</li>
           <li>Balanced illustration placement within a controlled frame</li>
         </ul>
       </div>
 
-      <div style="border:1.5px solid rgba(255,255,255,.55); border-radius:12px; padding:20px 20px 18px; margin-bottom:16px;">
-        <h4 style="font-size:19px; line-height:1.2; margin:0 0 14px 0;">Grid &amp; Typographic Refinement</h4>
-        <ul style="margin:0; padding-left:18px; color:var(--text); font-size:14px; line-height:1.65;">
+      <div style="border:1.5px solid rgba(0,0,0,.2); border-radius:12px; padding:20px 20px 18px; margin-bottom:16px;">
+        <h4 style="font-size:19px; line-height:1.2; margin:0 0 14px 0; color:#1a1a1a;">Grid &amp; Typographic Refinement</h4>
+        <ul style="margin:0; padding-left:18px; color:var(--muted); font-size:14px; line-height:1.65;">
           <li>Adjusted typographic weight and spacing</li>
           <li>Tested illustration scale within fixed margins</li>
           <li>Standardised information blocks for future releases</li>
@@ -469,20 +469,20 @@ Role: Lead Designer — Packaging & Brand Rollout
 </section>
 
 <section id="editions" style="width:960px; margin:0 auto; padding:34px 0 0; position:relative;">
-  <div style="border-top:1px solid rgba(255,255,255,.5); margin-bottom:34px;"></div>
+  <div style="border-top:1px solid rgba(0,0,0,.15); margin-bottom:34px;"></div>
 
   <div style="display:grid; grid-template-columns:1fr 430px; gap:36px; align-items:start; position:relative;">
     <div>
-      <h2 style="font-size:32px; line-height:1.04; margin-bottom:22px;">Application Across Editions</h2>
+      <h2 style="font-size:32px; line-height:1.04; margin-bottom:22px; color:#1a1a1a;">Application Across Editions</h2>
 
-      <p style="max-width:470px; font-size:15px; line-height:1.48; color:var(--text); margin-bottom:44px;">
+      <p style="max-width:470px; font-size:15px; line-height:1.48; color:var(--muted); margin-bottom:44px;">
         The label system was consistently applied across subsequent release, maintaining structural integrity while allowing each edition to retain its own visual identity.
       </p>
 
-      <div style="position:relative; width:370px; min-height:148px; border:1.5px solid rgba(255,255,255,.58); border-radius:8px; padding:26px 24px 20px 88px; color:var(--text); z-index:3;">
+      <div style="position:relative; width:370px; min-height:148px; border:1.5px solid rgba(0,0,0,.2); border-radius:8px; padding:26px 24px 20px 88px; color:var(--muted); z-index:3;">
         <img src="assets/samaroli_-acrossedition.png" alt="3D Modeling bottle" style="position:absolute; left:-10px; bottom:-106px; width:92px; z-index:5;">
 
-        <h4 style="font-size:20px; line-height:1.15; margin-bottom:10px;">Application Across Editions</h4>
+        <h4 style="font-size:20px; line-height:1.15; margin-bottom:10px; color:#1a1a1a;">Application Across Editions</h4>
         <ul style="padding-left:18px; font-size:14px; line-height:1.45;">
           <li>Cohesive brand recognition</li>
           <li>Scalable production workflow</li>
@@ -499,11 +499,11 @@ Role: Lead Designer — Packaging & Brand Rollout
   </div>
 </section>
 
-<div style="width:calc(100% + 44px); margin-left:-22px; margin-right:-22px; height:48px; margin-top:42px; background:linear-gradient(90deg, rgba(90,90,90,.55) 0%, rgba(24,24,24,.9) 50%, rgba(0,0,0,1) 100%);"></div>
+<div style="width:calc(100% + 44px); margin-left:-22px; margin-right:-22px; height:48px; margin-top:42px; background:linear-gradient(90deg, rgba(220,220,220,.65) 0%, rgba(160,160,160,.45) 50%, rgba(80,80,80,.75) 100%);"></div>
 <section id="production" style="padding:0 0 34px;">
   <div style="width:910px; margin:0 auto; position:relative; overflow:hidden; margin-top:-1px;">
     <img src="assets/samaroli_-production-banner.png" alt="Production and Material Strategy">
-    <div style="position:absolute; left:98px; top:94px; width:360px; z-index:4; color:var(--text);">
+    <div style="position:absolute; left:98px; top:94px; width:360px; z-index:4; color:#f3f0e6;">
       <h2 style="font-size:34px; line-height:1.02; margin-bottom:18px;">Production &amp;<br>Material Strategy</h2>
       <h3 style="font-size:22px; line-height:1.12; margin-bottom:14px;">Production &amp; Material Strategy</h3>
       <p style="font-size:16px; line-height:1.45; max-width:300px;">
@@ -519,8 +519,8 @@ Role: Lead Designer — Packaging & Brand Rollout
         <img src="assets/samaroli_-foil.png" alt="Foil, UV &amp; Surface Detailing">
       </div>
       <div>
-        <h4 style="font-size:24px; line-height:1.1; margin-bottom:12px;">Foil, UV &amp; Surface Detailing</h4>
-        <ul style="padding-left:18px; font-size:14px; line-height:1.62; color:var(--text);">
+        <h4 style="font-size:24px; line-height:1.1; margin-bottom:12px; color:#1a1a1a;">Foil, UV &amp; Surface Detailing</h4>
+        <ul style="padding-left:18px; font-size:14px; line-height:1.62; color:var(--muted);">
           <li>Specified gold foil stamping for brand emphasis</li>
           <li>Applied spot UV to enhance illustration contrast</li>
           <li>Controlled emboss depth to balance tactility and legibility</li>
@@ -531,8 +531,8 @@ Role: Lead Designer — Packaging & Brand Rollout
 
     <div style="display:grid; grid-template-columns:1fr 340px; gap:34px; align-items:center;">
       <div>
-        <h4 style="font-size:24px; line-height:1.1; margin-bottom:12px;">Paper &amp; Texture Selection</h4>
-        <ul style="padding-left:18px; font-size:14px; line-height:1.62; color:var(--text);">
+        <h4 style="font-size:24px; line-height:1.1; margin-bottom:12px; color:#1a1a1a;">Paper &amp; Texture Selection</h4>
+        <ul style="padding-left:18px; font-size:14px; line-height:1.62; color:var(--muted);">
           <li>Selected textured stock to reflect artisanal character</li>
           <li>Evaluated paper weight and grain direction</li>
           <li>Reviewed ink absorption and colour consistency</li>
@@ -548,8 +548,8 @@ Role: Lead Designer — Packaging & Brand Rollout
         <img src="assets/samaroli_-proof.png" alt="Proofing and Print Accuracy">
       </div>
       <div>
-        <h4 style="font-size:24px; line-height:1.1; margin-bottom:12px;">Proofing &amp; Print Accuracy</h4>
-        <ul style="padding-left:18px; font-size:14px; line-height:1.62; color:var(--text);">
+        <h4 style="font-size:24px; line-height:1.1; margin-bottom:12px; color:#1a1a1a;">Proofing &amp; Print Accuracy</h4>
+        <ul style="padding-left:18px; font-size:14px; line-height:1.62; color:var(--muted);">
           <li>Reviewed digital and physical proofs</li>
           <li>Calibrated colour consistency across batches</li>
           <li>Ensured alignment precision on multi-layer finishes</li>
@@ -562,9 +562,9 @@ Role: Lead Designer — Packaging & Brand Rollout
 
 <section id="digital" style="width:980px; margin:0 auto; padding:62px 0 34px;">
   <div style="text-align:center; margin-bottom:46px;">
-    <h2 style="font-size:34px; line-height:1.02; margin-bottom:10px;">Digital &amp; Campaign Rollout</h2>
-    <h3 style="font-size:20px; line-height:1.15; margin-bottom:24px;">Brand Extension &amp; Digital Rollout</h3>
-    <p style="max-width:670px; margin:0 auto; font-size:16px; line-height:1.45; color:var(--text);">
+    <h2 style="font-size:34px; line-height:1.02; margin-bottom:10px; color:#1a1a1a;">Digital &amp; Campaign Rollout</h2>
+    <h3 style="font-size:20px; line-height:1.15; margin-bottom:24px; color:#1a1a1a;">Brand Extension &amp; Digital Rollout</h3>
+    <p style="max-width:670px; margin:0 auto; font-size:16px; line-height:1.45; color:var(--muted);">
       The packaging system was extended across digital and campaign touchpoints to maintain a unified brand presence.
     </p>
   </div>
@@ -575,8 +575,8 @@ Role: Lead Designer — Packaging & Brand Rollout
         <img src="assets/samaroli_-website-application.png" alt="Website Application">
       </div>
 
-      <div style="border:1.5px solid rgba(255,255,255,.58); border-radius:8px; padding:16px 18px; color:var(--text);">
-        <h4 style="font-size:19px; line-height:1.15; margin-bottom:10px;">Social Media Assets</h4>
+      <div style="border:1.5px solid rgba(0,0,0,.2); border-radius:8px; padding:16px 18px; color:var(--muted);">
+        <h4 style="font-size:19px; line-height:1.15; margin-bottom:10px; color:#1a1a1a;">Social Media Assets</h4>
         <ul style="padding-left:18px; font-size:14px; line-height:1.5;">
           <li>Developed launch visuals for limited-edition releases</li>
           <li>Art-directed product photography for social platforms</li>
@@ -586,8 +586,8 @@ Role: Lead Designer — Packaging & Brand Rollout
     </div>
 
     <div style="display:grid; grid-template-columns:1fr; row-gap:28px;">
-      <div style="border:1.5px solid rgba(255,255,255,.58); border-radius:8px; padding:16px 18px; color:var(--text);">
-        <h4 style="font-size:19px; line-height:1.15; margin-bottom:10px;">Website Application</h4>
+      <div style="border:1.5px solid rgba(0,0,0,.2); border-radius:8px; padding:16px 18px; color:var(--muted);">
+        <h4 style="font-size:19px; line-height:1.15; margin-bottom:10px; color:#1a1a1a;">Website Application</h4>
         <ul style="padding-left:18px; font-size:14px; line-height:1.5;">
           <li>Adapted packaging hierarchy for product-led web layouts</li>
           <li>Ensured consistency between physical packaging and online presentation</li>
@@ -595,8 +595,8 @@ Role: Lead Designer — Packaging & Brand Rollout
         </ul>
       </div>
 
-      <div style="border:1.5px solid rgba(255,255,255,.58); border-radius:8px; padding:16px 18px; color:var(--text);">
-        <h4 style="font-size:19px; line-height:1.15; margin-bottom:10px;">Campaign Film &amp; Social Rollout</h4>
+      <div style="border:1.5px solid rgba(0,0,0,.2); border-radius:8px; padding:16px 18px; color:var(--muted);">
+        <h4 style="font-size:19px; line-height:1.15; margin-bottom:10px; color:#1a1a1a;">Campaign Film &amp; Social Rollout</h4>
         <p style="margin-bottom:12px; font-size:14px; line-height:1.5;">
           Led the end-to-end production of a short-form launch film to support the limited-edition release.
         </p>
@@ -633,9 +633,9 @@ Role: Lead Designer — Packaging & Brand Rollout
       </div>
     </div>
 
-    <div style="border:1.5px solid rgba(255,255,255,.58); border-radius:12px; padding:20px 22px 18px;">
-      <h4 style="font-size:19px; line-height:1.15; margin-bottom:10px;">Catalogue Design</h4>
-      <ul style="padding-left:18px; font-size:14px; line-height:1.55; color:var(--text);">
+    <div style="border:1.5px solid rgba(0,0,0,.2); border-radius:12px; padding:20px 22px 18px;">
+      <h4 style="font-size:19px; line-height:1.15; margin-bottom:10px; color:#1a1a1a;">Catalogue Design</h4>
+      <ul style="padding-left:18px; font-size:14px; line-height:1.55; color:var(--muted);">
         <li>Structured product spreads using the established typographic hierarchy</li>
         <li>Maintained consistent visual rhythm across editorial layouts</li>
         <li>Ensured clarity of technical information within premium layout formats</li>
@@ -647,9 +647,9 @@ Role: Lead Designer — Packaging & Brand Rollout
     <img src="assets/samaroli_-retail-row.png" alt="Retail and physical application">
   </div>
 
-  <div style="width:540px; margin-left:48px; border:1.5px solid rgba(255,255,255,.58); border-radius:12px; padding:20px 22px 18px;">
-    <h4 style="font-size:19px; line-height:1.15; margin-bottom:10px;">Retail &amp; Physical Application</h4>
-    <ul style="padding-left:18px; font-size:14px; line-height:1.55; color:var(--text);">
+  <div style="width:540px; margin-left:48px; border:1.5px solid rgba(0,0,0,.2); border-radius:12px; padding:20px 22px 18px;">
+    <h4 style="font-size:19px; line-height:1.15; margin-bottom:10px; color:#1a1a1a;">Retail &amp; Physical Application</h4>
+    <ul style="padding-left:18px; font-size:14px; line-height:1.55; color:var(--muted);">
       <li>Applied brand consistency across wooden presentation boxes</li>
       <li>Managed packaging alignment between bottle, box and printed collateral</li>
       <li>Reinforced premium positioning through cohesive physical detailing</li>
@@ -662,14 +662,14 @@ Role: Lead Designer — Packaging & Brand Rollout
     </div>
 
     <div>
-      <h2 style="font-size:34px; line-height:1.05; margin-bottom:18px;">Before / After Evolution</h2>
-      <p style="font-size:16px; line-height:1.48; color:var(--text); margin-bottom:28px; max-width:430px;">
+      <h2 style="font-size:34px; line-height:1.05; margin-bottom:18px; color:#1a1a1a;">Before / After Evolution</h2>
+      <p style="font-size:16px; line-height:1.48; color:var(--muted); margin-bottom:28px; max-width:430px;">
         The evolved label system strengthened typographic hierarchy and improved structural clarity while preserving brand heritage.
       </p>
 
-      <div style="border:1.5px solid rgba(255,255,255,.58); border-radius:12px; padding:20px 22px 18px;">
-        <h4 style="font-size:19px; line-height:1.15; margin-bottom:10px;">Key Improvements</h4>
-        <ul style="padding-left:18px; font-size:14px; line-height:1.55; color:var(--text);">
+      <div style="border:1.5px solid rgba(0,0,0,.2); border-radius:12px; padding:20px 22px 18px;">
+        <h4 style="font-size:19px; line-height:1.15; margin-bottom:10px; color:#1a1a1a;">Key Improvements</h4>
+        <ul style="padding-left:18px; font-size:14px; line-height:1.55; color:var(--muted);">
           <li>Clearer typographic hierarchy</li>
           <li>Improved spacing and alignment</li>
           <li>More structured information layout</li>
@@ -687,15 +687,16 @@ Role: Lead Designer — Packaging & Brand Rollout
 </section>
 
 <div style="width:calc(100% + 44px); margin:18px -22px -34px; background:#000; border-top:1px solid rgba(255,255,255,.14); padding:16px 26px; display:flex; align-items:center; justify-content:space-between;">
-  <div style="color:var(--muted); font-size:13px; line-height:1.4;">
+  <div style="color:#c8c1a3; font-size:13px; line-height:1.4;">
     © 2026 Chi Wai Lau. All Rights Reserved.
   </div>
 
-  <a href="#" style="display:inline-flex; align-items:center; justify-content:center; min-width:124px; height:40px; border:1px solid rgba(255,255,255,.28); color:var(--text); font-size:13px; font-weight:700; border-radius:999px;">Back to top ↑</a>
+  <a href="#" style="display:inline-flex; align-items:center; justify-content:center; min-width:124px; height:40px; border:1px solid rgba(255,255,255,.28); color:#f3f0e6; font-size:13px; font-weight:700; border-radius:999px;">Back to top ↑</a>
 </div>
 
 </div>
 </div>
+
 <!-- MOBILE VERSION -->
 
 <div class="mobile-page">
@@ -727,7 +728,7 @@ Role: Lead Designer — Packaging & Brand Rollout
       <a href="illustration-book.html">Illustration</a>
     </nav>
 
-    <main style="padding-top:var(--mobile-header-h); background:#000;">
+    <main style="padding-top:var(--mobile-header-h); background:#ffffff;">
 
 <section style="position:relative; width:100%;">
   <div style="position:relative; width:100%; overflow:hidden;">
@@ -771,28 +772,28 @@ Role: Lead Designer — Packaging & Brand Rollout
 </div>
   </div>
 </section>
-      <section style="background:#f4f1e8; padding:20px 16px 18px;">
+      <section style="background:#ffffff; padding:20px 16px 18px;">
         <h2 style="
           font-size:18px;
           line-height:1.1;
           font-weight:700;
           margin-bottom:8px;
-          color:#262114;">
+          color:#1a1a1a;">
           The Challenge
         </h2>
 
         <p style="
           font-size:13px;
           line-height:1.5;
-          color:#3c3528;">
+          color:#333333;">
           Refined and systemised the label structure to improve hierarchy, scalability and production consistency, while preserving Samaroli’s heritage aesthetic.
         </p>
       </section>
 
-      <section style="background:#171702; color:#fff; text-align:center; padding:22px 16px 14px;">
+      <section style="background:#f7f7f7; color:#555555; text-align:center; padding:22px 16px 14px;">
         <div style="
           font-size:12px;
-          color:#c9c2b4;
+          color:#555555;
           margin-bottom:14px;
           font-weight:700;
           letter-spacing:.2px;">
@@ -800,34 +801,34 @@ Role: Lead Designer — Packaging & Brand Rollout
         </div>
       </section>
 
-      <section style="background:#171702; padding:0 0 20px;">
-        <div style="width:86%; margin:0 auto 14px; background:#efede7; border-radius:16px; padding:10px;">
+      <section style="background:#f7f7f7; padding:0 0 20px;">
+        <div style="width:86%; margin:0 auto 14px; background:#ffffff; border-radius:16px; padding:10px; border:1px solid rgba(0,0,0,.06);">
           <img src="assets/samaroli-mobile_card-01.png" alt="Label system comparison" style="border-radius:10px;">
         </div>
 
-        <div style="width:86%; margin:0 auto 14px; background:#efede7; border-radius:16px; padding:10px;">
+        <div style="width:86%; margin:0 auto 14px; background:#ffffff; border-radius:16px; padding:10px; border:1px solid rgba(0,0,0,.06);">
           <img src="assets/samaroli-mobile_card-02.png" alt="Mockup and campaign direction" style="border-radius:10px;">
         </div>
 
-        <div style="width:86%; margin:0 auto 14px; background:#efede7; border-radius:16px; padding:10px;">
+        <div style="width:86%; margin:0 auto 14px; background:#ffffff; border-radius:16px; padding:10px; border:1px solid rgba(0,0,0,.06);">
           <img src="assets/samaroli-mobile_card-03.png" alt="POS and print" style="border-radius:10px;">
         </div>
 
-        <div style="width:86%; margin:0 auto 14px; background:#efede7; border-radius:16px; padding:10px;">
+        <div style="width:86%; margin:0 auto 14px; background:#ffffff; border-radius:16px; padding:10px; border:1px solid rgba(0,0,0,.06);">
           <img src="assets/samaroli-mobile_card-04.png" alt="Retail output" style="border-radius:10px;">
         </div>
 
-        <div style="width:86%; margin:0 auto 14px; background:#efede7; border-radius:16px; padding:10px;">
+        <div style="width:86%; margin:0 auto 14px; background:#ffffff; border-radius:16px; padding:10px; border:1px solid rgba(0,0,0,.06);">
           <img src="assets/samaroli-mobile_card-05.png" alt="Campaign and editorial" style="border-radius:10px;">
         </div>
       </section>
 
-      <section style="background:#201f04; padding:16px 14px 18px;">
+      <section style="background:#f7f7f7; padding:16px 14px 18px;">
         <h2 style="
           font-size:28px;
           line-height:1.02;
           margin:0 0 10px;
-          color:#f5f0df;
+          color:#1a1a1a;
           font-weight:700;
           letter-spacing:-0.3px;">
           My Role
@@ -836,7 +837,7 @@ Role: Lead Designer — Packaging & Brand Rollout
         <div style="display:flex; gap:12px; align-items:flex-start;">
           <div style="flex:1 1 auto; min-width:0;">
             <p style="
-              color:#e6deca;
+              color:#333333;
               font-size:12px;
               line-height:1.5;
               margin-bottom:14px;
@@ -853,12 +854,12 @@ Role: Lead Designer — Packaging & Brand Rollout
         </div>
       </section>
 
-      <section style="background:#f4f1e8; color:#1f1f1f; padding:18px 14px 18px;">
+      <section style="background:#ffffff; color:#1f1f1f; padding:18px 14px 18px;">
         <h2 style="
           font-size:28px;
           line-height:1.04;
           margin-bottom:8px;
-          color:#231f12;
+          color:#1a1a1a;
           font-weight:700;
           letter-spacing:-0.3px;">
           Label System Development
@@ -868,7 +869,7 @@ Role: Lead Designer — Packaging & Brand Rollout
           font-size:14px;
           line-height:1.3;
           margin-bottom:10px;
-          color:#6c644b;
+          color:#555555;
           font-weight:700;">
           Label System Development
         </h3>
@@ -876,7 +877,7 @@ Role: Lead Designer — Packaging & Brand Rollout
         <p style="
           font-size:12px;
           line-height:1.5;
-          color:#2f2a22;
+          color:#333333;
           margin-bottom:14px;
           font-weight:400;">
           A consistent visual system was created to support premium limited editions while allowing
@@ -889,12 +890,12 @@ Role: Lead Designer — Packaging & Brand Rollout
         </div>
       </section>
 
-      <section style="background:#201f04; padding:16px 14px 18px;">
+      <section style="background:#f7f7f7; padding:16px 14px 18px;">
         <h2 style="
           font-size:28px;
           line-height:1.04;
           margin-bottom:8px;
-          color:#f3efdf;
+          color:#1a1a1a;
           font-weight:700;
           letter-spacing:-0.3px;">
           Production &amp; Material Strategy
@@ -903,7 +904,7 @@ Role: Lead Designer — Packaging & Brand Rollout
         <p style="
           font-size:12px;
           line-height:1.5;
-          color:#d9d2bf;
+          color:#333333;
           margin-bottom:12px;
           font-weight:400;">
           Print structure, substrate behaviour and finishing logic were reviewed to ensure the label
@@ -916,7 +917,7 @@ Role: Lead Designer — Packaging & Brand Rollout
         <div style="
           font-size:11px;
           line-height:1.45;
-          color:#d8d0bb;
+          color:#555555;
           text-align:center;
           margin:-4px auto 14px;
           width:86%;">
@@ -929,7 +930,7 @@ Role: Lead Designer — Packaging & Brand Rollout
         <div style="
           font-size:11px;
           line-height:1.45;
-          color:#d8d0bb;
+          color:#555555;
           text-align:center;
           margin:-4px auto 14px;
           width:86%;">
@@ -942,7 +943,7 @@ Role: Lead Designer — Packaging & Brand Rollout
         <div style="
           font-size:11px;
           line-height:1.45;
-          color:#d8d0bb;
+          color:#555555;
           text-align:center;
           margin:-4px auto 14px;
           width:86%;">
@@ -950,12 +951,12 @@ Role: Lead Designer — Packaging & Brand Rollout
         </div>
       </section>
 
-      <section style="background:#f4f1e8; color:#1f1f1f; padding:18px 14px 18px;">
+      <section style="background:#ffffff; color:#1f1f1f; padding:18px 14px 18px;">
         <h2 style="
           font-size:28px;
           line-height:1.04;
           margin-bottom:8px;
-          color:#231f12;
+          color:#1a1a1a;
           font-weight:700;
           letter-spacing:-0.3px;">
           Digital &amp; Campaign Rollout
@@ -964,7 +965,7 @@ Role: Lead Designer — Packaging & Brand Rollout
         <p style="
           font-size:12px;
           line-height:1.5;
-          color:#2f2a22;
+          color:#333333;
           margin-bottom:14px;
           font-weight:400;">
           The packaging system extended into web visuals, launch assets and digital presentation materials,
@@ -992,12 +993,12 @@ Role: Lead Designer — Packaging & Brand Rollout
         </div>
       </section>
 
-      <section style="background:#201f04; padding:16px 14px 18px;">
+      <section style="background:#f7f7f7; padding:16px 14px 18px;">
         <h2 style="
           font-size:28px;
           line-height:1.04;
           margin-bottom:8px;
-          color:#f3efdf;
+          color:#1a1a1a;
           font-weight:700;
           letter-spacing:-0.3px;">
           Editorial &amp; Retail Application
@@ -1011,7 +1012,7 @@ Role: Lead Designer — Packaging & Brand Rollout
         <p style="
           font-size:12px;
           line-height:1.5;
-          color:#d9d2bf;
+          color:#333333;
           margin-bottom:30px;">
           Additional visual outputs were adapted across editorial pages, retail communication and display-led formats, strengthening the premium identity across multiple touchpoints.
         </p>
@@ -1029,7 +1030,7 @@ Role: Lead Designer — Packaging & Brand Rollout
 
     <footer style="
       background:#000;
-      color:#9f9a67;
+      color:#c8c1a3;
       text-align:center;
       padding:26px 20px 34px;
       font-size:13px;
