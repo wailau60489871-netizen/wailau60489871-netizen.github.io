@@ -7,15 +7,15 @@
 
   <style>
     :root {
-      --bg: #1f1f1f;
-      --panel: rgba(38, 38, 38, 0.85);
-      --panel-border: rgba(255, 255, 255, 0.16);
-      --text: #f3f0e6;
-      --muted: #c8c1a3;
-      --line: rgba(255,255,255,0.35);
+      --bg: #ffffff;
+      --panel: #ffffff;
+      --panel-border: rgba(0, 0, 0, 0.12);
+      --text: #1a1a1a;
+      --muted: #555555;
+      --line: rgba(0, 0, 0, 0.15);
       --menu-bg: rgba(8, 8, 8, 0.96);
-      --button-bg: rgba(255,255,255,0.06);
-      --button-border: rgba(255,255,255,0.24);
+      --button-bg: rgba(0, 0, 0, 0.04);
+      --button-border: rgba(0, 0, 0, 0.25);
       --mobile-header-h: 74px;
       --mobile-max-width: 430px;
     }
@@ -37,9 +37,7 @@
 
     body {
       min-height: 100vh;
-      background:
-        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.72)),
-        url("assets/hero-studio.png") center center / cover no-repeat fixed;
+      background: var(--bg);
     }
 
     a {
@@ -80,7 +78,7 @@
       font-size: 22px;
       font-weight: 800;
       letter-spacing: 1px;
-      color: var(--text);
+      color: #f3f0e6;
     }
 
     .site-title .name-word {
@@ -89,7 +87,7 @@
       font-size: 12px;
       font-weight: 600;
       letter-spacing: 0.6px;
-      color: var(--muted);
+      color: #d8d2bf;
     }
 
     .topbar {
@@ -109,7 +107,7 @@
       gap: 32px;
       align-items: center;
       font-weight: 700;
-      color: var(--muted);
+      color: #c8c1a3;
       font-size: 18px;
     }
 
@@ -122,7 +120,7 @@
     }
 
     .nav a:hover {
-      color: var(--text);
+      color: #ffffff;
     }
 
     .dropdown {
@@ -158,7 +156,7 @@
     .dropdown-menu a {
       display: block;
       padding: 7px 0;
-      color: var(--muted);
+      color: #c8c1a3;
       font-size: 17px;
       font-weight: 700;
       transition: color 0.2s ease, transform 0.2s ease;
@@ -173,7 +171,7 @@
     }
 
     .dropdown-menu a:hover {
-      color: var(--text);
+      color: #ffffff;
       transform: translateX(4px);
     }
 
@@ -189,7 +187,7 @@
     .hero-image-wrap {
       position: relative;
       overflow: hidden;
-      border: 1px solid rgba(255,255,255,0.05);
+      border: 1px solid rgba(0,0,0,0.08);
       background: #111;
     }
 
@@ -232,6 +230,7 @@
       font-size: 30px;
       line-height: 1.2;
       font-weight: 700;
+      color: #f3f0e6;
     }
 
     .bottom-grid {
@@ -250,7 +249,7 @@
 
     .side-title {
       display: inline-block;
-      border: 1px solid rgba(255,255,255,0.38);
+      border: 1px solid rgba(0,0,0,0.3);
       padding: 13px 18px;
       font-size: 18px;
       font-weight: 700;
@@ -303,7 +302,7 @@
       overflow-y: scroll;
       padding-right: 18px;
       scrollbar-width: auto;
-      scrollbar-color: rgba(255,255,255,0.45) rgba(255,255,255,0.08);
+      scrollbar-color: rgba(0,0,0,0.3) rgba(0,0,0,0.05);
     }
 
     .project-detail::-webkit-scrollbar {
@@ -311,11 +310,11 @@
     }
 
     .project-detail::-webkit-scrollbar-track {
-      background: rgba(255,255,255,0.08);
+      background: rgba(0,0,0,0.05);
     }
 
     .project-detail::-webkit-scrollbar-thumb {
-      background: rgba(255,255,255,0.45);
+      background: rgba(0,0,0,0.3);
       border-radius: 20px;
     }
 
@@ -339,8 +338,8 @@
       width: 100%;
       aspect-ratio: 1 / 1;
       overflow: hidden;
-      border: 1px solid rgba(255,255,255,0.18);
-      background: rgba(0,0,0,0.25);
+      border: 1px solid rgba(0,0,0,0.12);
+      background: rgba(0,0,0,0.04);
     }
 
     .project-preview-image img {
@@ -372,8 +371,8 @@
     }
 
     .project-button:hover {
-      background: rgba(255,255,255,0.12);
-      border-color: rgba(255,255,255,0.38);
+      background: rgba(0,0,0,0.08);
+      border-color: rgba(0,0,0,0.4);
       transform: translateY(-1px);
     }
 
@@ -411,7 +410,7 @@
     .footer {
       margin-top: 34px;
       padding-top: 18px;
-      border-top: 1px solid rgba(255,255,255,0.16);
+      border-top: 1px solid rgba(0,0,0,0.12);
       text-align: center;
       color: var(--muted);
       font-size: 14px;
@@ -426,14 +425,14 @@
       width: 100%;
       max-width: 100%;
       overflow: hidden;
-      background: #000;
+      background: #ffffff;
     }
 
     .mobile-shell {
       width: 100%;
       max-width: var(--mobile-max-width);
       margin: 0 auto;
-      background: #000;
+      background: #ffffff;
       min-height: 100vh;
       position: relative;
       overflow: hidden;
@@ -492,7 +491,7 @@
       left: 0;
       width: 100%;
       height: 2.5px;
-      background: #b5b5b5;
+      background: #ffffff;
       border-radius: 2px;
       transition: transform 0.25s ease, opacity 0.25s ease, top 0.25s ease;
     }
@@ -565,7 +564,7 @@
 
     .mobile-content {
       padding-top: var(--mobile-header-h);
-      background: #000;
+      background: #ffffff;
     }
 
     .mobile-hero {
@@ -611,13 +610,13 @@
     }
 
     .mobile-intro {
-      background: #222222;
+      background: #ffffff;
       padding: 28px 24px 32px 34px;
     }
 
     .mobile-intro p {
       margin: 0 0 18px;
-      color: #c8c1a3;
+      color: #333333;
       font-size: 17px;
       line-height: 1.55;
       letter-spacing: 0.1px;
@@ -629,7 +628,7 @@
     }
 
     .mobile-work-list {
-      background: #000;
+      background: #ffffff;
       padding: 0;
     }
 
@@ -639,7 +638,7 @@
       width: 100%;
       height: 128px;
       overflow: hidden;
-      background: #111;
+      background: #f0f0f0;
       margin-bottom: 6px;
     }
 
@@ -695,18 +694,18 @@
     }
 
     .mobile-footer {
-      background: #000;
-      color: #b5b5b5;
+      background: #ffffff;
+      color: #555555;
       text-align: center;
       padding: 26px 20px 34px;
       font-size: 13px;
       line-height: 1.6;
-      border-top: 1px solid rgba(255,255,255,0.08);
+      border-top: 1px solid rgba(0,0,0,0.1);
     }
 
     @media (max-width: 768px) {
       body {
-        background: #000;
+        background: #ffffff;
       }
 
       .desktop-page {
