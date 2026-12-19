@@ -7,18 +7,18 @@
 
   <style>
     :root{
-      --text:#f3f0e6;
-      --muted:#d8d1b7;
-      --panel-border:rgba(188,178,110,.28);
-      --line:rgba(255,255,255,.22);
+      --text:#1a1a1a;
+      --muted:#555555;
+      --panel-border:rgba(0,0,0,.12);
+      --line:rgba(0,0,0,.12);
       --menu-bg:rgba(8,8,8,.96);
-      --box-line:rgba(255,255,255,.58);
-      --bg-olive:rgba(40,38,5,.88);
-      --gold-bar:#7f7440;
+      --box-line:rgba(0,0,0,.25);
+      --bg-olive:#ffffff;
+      --gold-bar:#c1b6a3;
 
       --mobile-max-width:430px;
       --mobile-header-h:78px;
-      --mobile-gold:#c1b6a3;
+      --mobile-gold:#f3f0e8;
     }
 
     *{
@@ -30,6 +30,7 @@
     html{
       scroll-behavior:smooth;
       overflow-x:auto;
+      background:#ffffff;
     }
 
     body{
@@ -37,9 +38,7 @@
       overflow-x:auto;
       font-family:Arial, Helvetica, sans-serif;
       color:var(--text);
-      background:
-        linear-gradient(rgba(0,0,0,.58), rgba(0,0,0,.76)),
-        url("assets/hero-studio.png") center center / cover no-repeat fixed;
+      background:#ffffff;
     }
 
     a{
@@ -105,7 +104,7 @@
       place-items:center;
       font-weight:700;
       font-size:24px;
-      color:var(--text);
+      color:#f3f0e6;
       flex:0 0 auto;
     }
 
@@ -114,7 +113,7 @@
       gap:34px;
       align-items:center;
       font-weight:700;
-      color:var(--muted);
+      color:#c8c1a3;
       font-size:14px;
     }
 
@@ -127,7 +126,7 @@
     }
 
     .nav a:hover{
-      color:var(--text);
+      color:#ffffff;
     }
 
     .dropdown{
@@ -162,7 +161,7 @@
     .dropdown-menu a{
       display:block;
       padding:6px 0;
-      color:var(--muted);
+      color:#c8c1a3;
       font-size:14px;
       font-weight:700;
       transition:color .2s ease, transform .2s ease;
@@ -176,7 +175,7 @@
     }
 
     .dropdown-menu a:hover{
-      color:var(--text);
+      color:#ffffff;
       transform:translateX(4px);
     }
 
@@ -190,12 +189,12 @@
       gap:16px;
       font-size:12px;
       font-weight:700;
-      color:var(--muted);
+      color:#c8c1a3;
       white-space:nowrap;
     }
 
     .quick-links-inline a:hover{
-      color:var(--text);
+      color:#ffffff;
     }
 
     .site-title{
@@ -209,7 +208,7 @@
       font-size:13px;
       font-weight:800;
       letter-spacing:1px;
-      color:var(--text);
+      color:#f3f0e6;
     }
 
     .name-word{
@@ -218,7 +217,7 @@
       font-size:10px;
       font-weight:600;
       letter-spacing:.6px;
-      color:var(--muted);
+      color:#c8c1a3;
     }
 
     /* =========================
@@ -226,7 +225,7 @@
     ========================== */
     .hero{
       margin:0 -20px 0 -20px;
-      border-bottom:1px solid rgba(255,255,255,.08);
+      border-bottom:1px solid rgba(0,0,0,.08);
     }
 
     .hero-image{
@@ -246,7 +245,7 @@
     .divider{
       width:1120px;
       margin:0 auto;
-      border-top:1px solid rgba(255,255,255,.35);
+      border-top:1px solid rgba(0,0,0,.15);
     }
 
     .title{
@@ -267,7 +266,7 @@
     .copy{
       font-size:14px;
       line-height:1.58;
-      color:var(--text);
+      color:var(--muted);
     }
 
     .copy ul{
@@ -289,13 +288,14 @@
       font-size:19px;
       line-height:1.15;
       margin-bottom:10px;
+      color:var(--text);
     }
 
     .box p,
     .box ul{
       font-size:14px;
       line-height:1.55;
-      color:var(--text);
+      color:var(--muted);
     }
 
     .box ul{
@@ -316,7 +316,7 @@
 
     .intro-right{
       padding-left:32px;
-      border-left:2px solid rgba(255,255,255,.55);
+      border-left:2px solid rgba(0,0,0,.25);
     }
 
     /* =========================
@@ -378,12 +378,14 @@
       font-size:22px;
       line-height:1.1;
       margin-bottom:12px;
+      color:var(--text);
     }
 
     .campaign-right-copy p,
     .campaign-right-copy ul{
       font-size:14px;
       line-height:1.62;
+      color:var(--muted);
     }
 
     .campaign-right-copy ul{
@@ -419,12 +421,14 @@
       font-size:22px;
       line-height:1.1;
       margin-bottom:22px;
+      color:var(--text);
     }
 
     .social-copy ul{
       padding-left:18px;
       font-size:14px;
       line-height:1.82;
+      color:var(--muted);
     }
 
     .food-strip{
@@ -492,6 +496,7 @@
       max-width:240px;
       margin-top:8px;
       transform:translateX(130px);
+      color:var(--text);
     }
 
     .env-right .copy{
@@ -526,12 +531,14 @@
       font-size:22px;
       line-height:1.12;
       margin-bottom:16px;
+      color:var(--text);
     }
 
     .menu-right p,
     .menu-right ul{
       font-size:14px;
       line-height:1.68;
+      color:var(--muted);
     }
 
     .menu-right ul{
@@ -555,7 +562,7 @@
     }
 
     .copyright{
-      color:var(--muted);
+      color:#c8c1a3;
       font-size:13px;
       line-height:1.4;
     }
@@ -567,7 +574,7 @@
       min-width:124px;
       height:40px;
       border:1px solid rgba(255,255,255,.28);
-      color:var(--text);
+      color:#f3f0e6;
       font-size:13px;
       font-weight:700;
       border-radius:999px;
@@ -600,7 +607,7 @@
         max-width:100%;
         min-width:100%;
         overflow-x:hidden;
-        background:#000;
+        background:#ffffff;
       }
 
       body{
@@ -615,7 +622,7 @@
         display:block;
         width:100%;
         min-height:100vh;
-        background:#000;
+        background:#ffffff;
         overflow:hidden;
       }
 
@@ -625,7 +632,7 @@
         max-width:var(--mobile-max-width);
         margin:0 auto;
         min-height:100vh;
-        background:var(--bg-olive);
+        background:#ffffff;
         position:relative;
         overflow:hidden;
       }
@@ -656,7 +663,7 @@
         justify-content:center;
         font-weight:700;
         font-size:24px;
-        color:var(--text);
+        color:#f3f0e6;
         flex:0 0 auto;
       }
 
@@ -748,7 +755,7 @@
         font-size:18px;
         line-height:1.25;
         font-weight:700;
-        color:var(--text);
+        color:#f3f0e6;
       }
 
       .mobile-content-scroll{
@@ -778,28 +785,28 @@
         line-height:1.05;
         font-weight:700;
         margin-bottom:6px;
-        color:var(--text);
+        color:#1a1a1a;
       }
 
       .mobile-subtitle{
         font-size:16px;
         line-height:1.35;
         font-weight:700;
-        color:var(--text);
+        color:#555555;
         margin-bottom:14px;
       }
 
       .mobile-copy{
         font-size:14px;
         line-height:1.6;
-        color:var(--text);
+        color:#333333;
       }
 
       .mobile-section-title{
         font-size:22px;
         line-height:1.15;
         font-weight:700;
-        color:var(--text);
+        color:#1a1a1a;
         margin-bottom:14px;
       }
 
@@ -837,18 +844,18 @@
 
       .mobile-gold-section{
         background:var(--mobile-gold);
-        color:#000;
+        color:#1a1a1a;
         margin-top:28px;
         padding:28px 18px 36px;
       }
 
       .mobile-gold-section .mobile-section-title{
-        color:#000;
+        color:#1a1a1a;
         margin-bottom:12px;
       }
 
       .mobile-gold-section .mobile-copy{
-        color:#000;
+        color:#333333;
       }
 
       .mobile-gold-section .mobile-image-block{
@@ -860,7 +867,7 @@
         display:block;
         margin-top:40px;
         background:#000;
-        color:var(--muted);
+        color:#c8c1a3;
         text-align:center;
         padding:22px 16px 28px;
         font-size:12px;
@@ -1343,4 +1350,3 @@ document.addEventListener("keydown", (e) => {
 
 </body>
 </html>
-  
