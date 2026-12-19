@@ -7,22 +7,22 @@
 
   <style>
     :root{
-      --text:#f3f0e6;
-      --muted:#d8d1b7;
-      --panel-border:rgba(188,178,110,.28);
+      --text:#1a1a1a;
+      --muted:#555555;
+      --panel-border:rgba(0,0,0,.12);
       --menu-bg:rgba(8,8,8,.96);
-      --bg-olive:rgba(40,38,5,.88);
-      --line:rgba(255,255,255,.18);
-      --blue-panel:#20263a;
+      --bg-olive:#ffffff;
+      --line:rgba(0,0,0,.12);
+      --blue-panel:#f3f5f9;
 
       --mobile-header-h:74px;
       --mobile-max-width:430px;
-      --mobile-gold:#9f9a67;
-      --mobile-white:#f4f1e8;
-      --mobile-dark:#171702;
-      --mobile-olive:#201f04;
-      --mobile-body:#2f2a22;
-      --mobile-blue:#20263a;
+      --mobile-gold:#ffffff;
+      --mobile-white:#ffffff;
+      --mobile-dark:#f7f7f7;
+      --mobile-olive:#ffffff;
+      --mobile-body:#333333;
+      --mobile-blue:#f3f5f9;
     }
 
     *{
@@ -34,6 +34,7 @@
     html{
       scroll-behavior:smooth;
       overflow-x:auto;
+      background:#ffffff;
     }
 
     body{
@@ -41,9 +42,7 @@
       overflow-x:auto;
       font-family:Arial, Helvetica, sans-serif;
       color:var(--text);
-      background:
-        linear-gradient(rgba(0,0,0,.58), rgba(0,0,0,.76)),
-        url("assets/hero-studio.png") center center / cover no-repeat fixed;
+      background:#ffffff;
     }
 
     a{
@@ -109,7 +108,7 @@
       place-items:center;
       font-weight:700;
       font-size:24px;
-      color:var(--text);
+      color:#f3f0e6;
       flex:0 0 auto;
     }
 
@@ -118,7 +117,7 @@
       gap:34px;
       align-items:center;
       font-weight:700;
-      color:var(--muted);
+      color:#c8c1a3;
       font-size:14px;
     }
 
@@ -131,7 +130,7 @@
     }
 
     .nav a:hover{
-      color:var(--text);
+      color:#ffffff;
     }
 
     .dropdown{
@@ -166,7 +165,7 @@
     .dropdown-menu a{
       display:block;
       padding:6px 0;
-      color:var(--muted);
+      color:#c8c1a3;
       font-size:14px;
       font-weight:700;
       transition:color .2s ease, transform .2s ease;
@@ -180,7 +179,7 @@
     }
 
     .dropdown-menu a:hover{
-      color:var(--text);
+      color:#ffffff;
       transform:translateX(4px);
     }
 
@@ -194,12 +193,12 @@
       gap:16px;
       font-size:12px;
       font-weight:700;
-      color:var(--muted);
+      color:#c8c1a3;
       white-space:nowrap;
     }
 
     .quick-links-inline a:hover{
-      color:var(--text);
+      color:#ffffff;
     }
 
     .site-title{
@@ -213,7 +212,7 @@
       font-size:13px;
       font-weight:800;
       letter-spacing:1px;
-      color:var(--text);
+      color:#f3f0e6;
     }
 
     .name-word{
@@ -222,7 +221,7 @@
       font-size:10px;
       font-weight:600;
       letter-spacing:.6px;
-      color:var(--muted);
+      color:#c8c1a3;
     }
 
     /* =========================
@@ -257,6 +256,7 @@
       font-weight:700;
       margin-bottom:14px;
       max-width:360px;
+      color:var(--text);
     }
 
     .illu-subtitle{
@@ -264,13 +264,13 @@
       line-height:1.25;
       font-weight:700;
       margin-bottom:0;
-      color:var(--text);
+      color:var(--muted);
     }
 
     .illu-copy{
       font-size:14px;
       line-height:1.62;
-      color:var(--text);
+      color:var(--muted);
     }
 
     .illu-top-right{
@@ -283,7 +283,7 @@
     }
 
     .drama-section{
-      background:rgba(0,0,0,.58);
+      background:#111111;
       margin:0 -20px;
       padding:46px 20px 42px;
     }
@@ -316,6 +316,7 @@
       top:56px;
       max-width:420px;
       z-index:3;
+      color:#f3f0e6;
     }
 
     .drama-title{
@@ -323,6 +324,7 @@
       line-height:1.15;
       font-weight:700;
       margin-bottom:18px;
+      color:#f3f0e6;
     }
 
     .drama-subtitle{
@@ -330,10 +332,12 @@
       line-height:1.22;
       font-weight:700;
       margin-bottom:26px;
+      color:#e4decb;
     }
 
     .drama-copy p{
       margin-bottom:16px;
+      color:#e4decb;
     }
 
     .label-section{
@@ -429,6 +433,7 @@
       line-height:1.16;
       font-weight:700;
       margin-bottom:12px;
+      color:var(--text);
     }
 
     .section-subtitle{
@@ -436,6 +441,7 @@
       line-height:1.22;
       font-weight:700;
       margin-bottom:20px;
+      color:var(--text);
     }
 
     .label-copy p{
@@ -496,11 +502,13 @@
       font-weight:700;
       margin-bottom:16px;
       max-width:220px;
+      color:var(--text);
     }
 
     .sketch-copy .section-subtitle{
       max-width:200px;
       margin-bottom:22px;
+      color:var(--text);
     }
 
     .sketch-copy p{
@@ -519,7 +527,7 @@
       width:500px;
       height:500px;
       border-radius:50%;
-      background:rgba(40,48,95,.65);
+      background:rgba(40,48,95,.08);
       z-index:1;
     }
 
@@ -543,7 +551,7 @@
     }
 
     .copyright{
-      color:var(--muted);
+      color:#c8c1a3;
       font-size:13px;
       line-height:1.4;
     }
@@ -555,7 +563,7 @@
       min-width:124px;
       height:40px;
       border:1px solid rgba(255,255,255,.28);
-      color:var(--text);
+      color:#f3f0e6;
       font-size:13px;
       font-weight:700;
       border-radius:999px;
@@ -575,14 +583,14 @@
       width:100%;
       max-width:100%;
       overflow:hidden;
-      background:#000;
+      background:#ffffff;
     }
 
     .mobile-shell{
       width:100%;
       max-width:var(--mobile-max-width);
       margin:0 auto;
-      background:#000;
+      background:#ffffff;
       min-height:100vh;
       position:relative;
       overflow:hidden;
@@ -715,10 +723,9 @@
 
     .mobile-content{
       padding-top:var(--mobile-header-h);
-      background:var(--mobile-olive);
+      background:#ffffff;
     }
 
-    /* top section changed to white background + green text */
     .mobile-intro{
       background:var(--mobile-white);
       padding:32px 18px 26px;
@@ -729,14 +736,14 @@
       font-size:28px;
       line-height:1.08;
       margin-bottom:10px;
-      color:#231f12;
+      color:#1a1a1a;
     }
 
     .mobile-intro h2{
       font-size:15px;
       line-height:1.25;
       margin-bottom:16px;
-      color:#231f12;
+      color:#555555;
       font-weight:700;
     }
 
@@ -756,7 +763,7 @@
     }
 
     .mobile-section.dark{
-      background:var(--mobile-olive);
+      background:#f7f7f7;
     }
 
     .mobile-section.blue{
@@ -764,15 +771,12 @@
     }
 
     .mobile-section.white h2,
-    .mobile-section.white h3{
-      color:#231f12;
-    }
-
+    .mobile-section.white h3,
     .mobile-section.dark h2,
     .mobile-section.dark h3,
     .mobile-section.blue h2,
     .mobile-section.blue h3{
-      color:#f3efdf;
+      color:#1a1a1a;
     }
 
     .mobile-section h2{
@@ -788,18 +792,12 @@
       font-weight:700;
     }
 
-    .mobile-section.white p{
-      font-size:12px;
-      line-height:1.55;
-      color:var(--mobile-body);
-      margin-bottom:12px;
-    }
-
+    .mobile-section.white p,
     .mobile-section.dark p,
     .mobile-section.blue p{
       font-size:12px;
       line-height:1.55;
-      color:#ddd6c4;
+      color:var(--mobile-body);
       margin-bottom:12px;
     }
 
@@ -808,47 +806,46 @@
       margin-bottom:16px;
     }
 
-    /* drama image cropped left black area + zoomed 30% */
-.mobile-drama-crop{
-  width:100%;
-  height:300px;
-  overflow:hidden;
-  margin-bottom:16px;
-  position:relative;
-  background:#000;
-}
+    .mobile-drama-crop{
+      width:100%;
+      height:300px;
+      overflow:hidden;
+      margin-bottom:16px;
+      position:relative;
+      background:#000;
+    }
 
-.mobile-drama-crop img{
-  width:100%;
-  height:100%;
-  object-fit:cover;
-  object-position:center center;
-  display:block;
-}
+    .mobile-drama-crop img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      object-position:center center;
+      display:block;
+    }
 
-.mobile-drama-overlay{
-  position:absolute;
-  left:26px;
-  top:50%;
-  transform:translateY(-50%);
-  z-index:2;
-  width:180px;
-  text-align:center;
-}
+    .mobile-drama-overlay{
+      position:absolute;
+      left:26px;
+      top:50%;
+      transform:translateY(-50%);
+      z-index:2;
+      width:180px;
+      text-align:center;
+    }
 
-.mobile-drama-overlay h2{
-  font-size:22px;
-  line-height:1.1;
-  margin-bottom:8px;
-  color:#f3efdf;
-}
+    .mobile-drama-overlay h2{
+      font-size:22px;
+      line-height:1.1;
+      margin-bottom:8px;
+      color:#f3efdf;
+    }
 
-.mobile-drama-overlay h3{
-  font-size:14px;
-  line-height:1.25;
-  color:#ddd6c4;
-  margin:0;
-}
+    .mobile-drama-overlay h3{
+      font-size:14px;
+      line-height:1.25;
+      color:#ddd6c4;
+      margin:0;
+    }
 
     .mobile-reel-strip{
       display:grid;
@@ -882,7 +879,7 @@
 
     .mobile-footer{
       background:#000;
-      color:var(--mobile-gold);
+      color:#c8c1a3;
       text-align:center;
       padding:26px 20px 34px;
       font-size:13px;
@@ -898,7 +895,7 @@
       body{
         min-width:0;
         overflow-x:hidden;
-        background:#000;
+        background:#ffffff;
       }
 
       .page{
@@ -1151,26 +1148,26 @@
           </p>
         </section>
 
-       <section class="mobile-section dark">
-  <div class="mobile-drama-crop">
-    <img src="assets/illustration_drama.png" alt="Drama poster illustration">
+        <section class="mobile-section dark">
+          <div class="mobile-drama-crop">
+            <img src="assets/illustration_drama.png" alt="Drama poster illustration">
 
-    <div class="mobile-drama-overlay">
-      <h2>Drama poster</h2>
-      <h3>Concept &amp; Visual Expression</h3>
-    </div>
-  </div>
+            <div class="mobile-drama-overlay">
+              <h2>Drama poster</h2>
+              <h3>Concept &amp; Visual Expression</h3>
+            </div>
+          </div>
 
-  <p>
-    This illustration was developed as a conceptual drama poster, focusing on emotional intensity and psychological atmosphere.
-  </p>
-  <p>
-    The visual language draws from theatrical poster traditions, where lighting, gesture and symbolic imagery work together to suggest a deeper narrative context.
-  </p>
-  <p>
-    The result is an illustration that communicates narrative through atmosphere rather than explicit storytelling.
-  </p>
-</section>
+          <p>
+            This illustration was developed as a conceptual drama poster, focusing on emotional intensity and psychological atmosphere.
+          </p>
+          <p>
+            The visual language draws from theatrical poster traditions, where lighting, gesture and symbolic imagery work together to suggest a deeper narrative context.
+          </p>
+          <p>
+            The result is an illustration that communicates narrative through atmosphere rather than explicit storytelling.
+          </p>
+        </section>
 
         <section class="mobile-section white">
           <div class="mobile-reel-strip">
