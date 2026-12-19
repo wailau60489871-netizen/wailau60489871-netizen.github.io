@@ -7,22 +7,22 @@
 
   <style>
     :root{
-      --bg:#1c1a00;
-      --text:#f3f0e6;
-      --muted:#d8d1b7;
-      --panel-border:rgba(188,178,110,.28);
+      --bg:#ffffff;
+      --text:#1a1a1a;
+      --muted:#555555;
+      --panel-border:rgba(0,0,0,.12);
       --menu-bg:rgba(8,8,8,.96);
-      --bg-olive:rgba(40,38,5,.88);
-      --line:rgba(255,255,255,.18);
+      --bg-olive:#ffffff;
+      --line:rgba(0,0,0,.12);
       --accent:#8e0000;
 
       --mobile-header-h:74px;
       --mobile-max-width:430px;
-      --mobile-gold:#9f9a67;
-      --mobile-white:#f4f1e8;
-      --mobile-dark:#171702;
-      --mobile-olive:#201f04;
-      --mobile-body:#2f2a22;
+      --mobile-gold:#ffffff;
+      --mobile-white:#ffffff;
+      --mobile-dark:#f7f7f7;
+      --mobile-olive:#f7f7f7;
+      --mobile-body:#333333;
     }
 
     *{
@@ -43,9 +43,7 @@
 
     body{
       min-height:100vh;
-      background:
-        linear-gradient(rgba(0,0,0,.58), rgba(0,0,0,.76)),
-        url("assets/hero-studio.png") center center / cover no-repeat fixed;
+      background:var(--bg);
     }
 
     a{
@@ -112,7 +110,7 @@
       place-items:center;
       font-weight:700;
       font-size:24px;
-      color:var(--text);
+      color:#f3f0e6;
       flex:0 0 auto;
     }
 
@@ -121,7 +119,7 @@
       gap:34px;
       align-items:center;
       font-weight:700;
-      color:var(--muted);
+      color:#c8c1a3;
       font-size:14px;
     }
 
@@ -134,7 +132,7 @@
     }
 
     .nav a:hover{
-      color:var(--text);
+      color:#ffffff;
     }
 
     .dropdown{
@@ -169,7 +167,7 @@
     .dropdown-menu a{
       display:block;
       padding:6px 0;
-      color:var(--muted);
+      color:#c8c1a3;
       font-size:14px;
       font-weight:700;
       transition:color .2s ease, transform .2s ease;
@@ -183,7 +181,7 @@
     }
 
     .dropdown-menu a:hover{
-      color:var(--text);
+      color:#ffffff;
       transform:translateX(4px);
     }
 
@@ -197,12 +195,12 @@
       gap:16px;
       font-size:12px;
       font-weight:700;
-      color:var(--muted);
+      color:#c8c1a3;
       white-space:nowrap;
     }
 
     .quick-links-inline a:hover{
-      color:var(--text);
+      color:#ffffff;
     }
 
     .site-title{
@@ -216,7 +214,7 @@
       font-size:13px;
       font-weight:800;
       letter-spacing:1px;
-      color:var(--text);
+      color:#f3f0e6;
     }
 
     .name-word{
@@ -225,7 +223,7 @@
       font-size:10px;
       font-weight:600;
       letter-spacing:.6px;
-      color:var(--muted);
+      color:#c8c1a3;
     }
 
     .kmb-page{
@@ -259,6 +257,7 @@
       line-height:1.05;
       font-weight:700;
       margin-bottom:18px;
+      color:var(--text);
     }
 
     .kmb-subtitle{
@@ -267,12 +266,13 @@
       font-weight:700;
       margin-bottom:22px;
       max-width:360px;
+      color:var(--text);
     }
 
     .kmb-copy{
       font-size:14px;
       line-height:1.62;
-      color:var(--text);
+      color:var(--muted);
     }
 
     .kmb-copy + .kmb-section-title{
@@ -285,6 +285,7 @@
       font-weight:700;
       margin-bottom:16px;
       max-width:340px;
+      color:var(--text);
     }
 
     .kmb-row{
@@ -364,7 +365,7 @@
     }
 
     .copyright{
-      color:var(--muted);
+      color:#c8c1a3;
       font-size:13px;
       line-height:1.4;
     }
@@ -376,7 +377,7 @@
       min-width:124px;
       height:40px;
       border:1px solid rgba(255,255,255,.28);
-      color:var(--text);
+      color:#f3f0e6;
       font-size:13px;
       font-weight:700;
       border-radius:999px;
@@ -396,14 +397,14 @@
       width:100%;
       max-width:100%;
       overflow:hidden;
-      background:#000;
+      background:#ffffff;
     }
 
     .mobile-shell{
       width:100%;
       max-width:var(--mobile-max-width);
       margin:0 auto;
-      background:#000;
+      background:#ffffff;
       min-height:100vh;
       position:relative;
       overflow:hidden;
@@ -540,19 +541,19 @@
       z-index:1;
     }
 
-.mobile-content{
-  padding-top:var(--mobile-header-h);
-  background:var(--mobile-olive);
-}
+    .mobile-content{
+      padding-top:var(--mobile-header-h);
+      background:var(--mobile-olive);
+    }
 
-.mobile-hero-image{
-  width:70%;
-  height:auto;
-  object-fit:cover;
-  object-position:center center;
-  display:block;
-  margin:14px auto 0;
-}
+    .mobile-hero-image{
+      width:70%;
+      height:auto;
+      object-fit:cover;
+      object-position:center center;
+      display:block;
+      margin:14px auto 0;
+    }
 
     .mobile-hero-overlay{
       position:absolute;
@@ -561,31 +562,32 @@
       z-index:1;
     }
 
-.mobile-hero-copy{
-  position:static;
-  padding:18px 14px;
-  background:var(--mobile-olive);
-  text-align:center;
-  color:#ffffff;
-}
+    .mobile-hero-copy{
+      position:static;
+      padding:18px 14px;
+      background:var(--mobile-olive);
+      text-align:center;
+      color:#1a1a1a;
+    }
 
-.mobile-hero-copy h1{
-  font-size:28px;
-  line-height:1.08;
-  font-weight:700;
-  color:#ffffff;
-  margin:0 0 8px 0;
-  text-shadow:none;
-}
+    .mobile-hero-copy h1{
+      font-size:28px;
+      line-height:1.08;
+      font-weight:700;
+      color:#1a1a1a;
+      margin:0 0 8px 0;
+      text-shadow:none;
+    }
 
-.mobile-hero-copy p{
-  font-size:12px;
-  line-height:1.5;
-  color:#ffffff;
-  margin:0;
-  text-shadow:none;
-  text-align:center;
-}
+    .mobile-hero-copy p{
+      font-size:12px;
+      line-height:1.5;
+      color:#555555;
+      margin:0;
+      text-shadow:none;
+      text-align:center;
+    }
+
     .mobile-white{
       background:var(--mobile-white);
       color:#1f1f1f;
@@ -596,7 +598,7 @@
       font-size:26px;
       line-height:1.08;
       margin-bottom:8px;
-      color:#231f12;
+      color:#1a1a1a;
       font-weight:700;
       letter-spacing:-0.2px;
     }
@@ -605,7 +607,7 @@
       font-size:16px;
       line-height:1.2;
       margin-bottom:10px;
-      color:#5b543f;
+      color:#555555;
       font-weight:700;
     }
 
@@ -622,7 +624,7 @@
 
     .mobile-dark h2,
     .mobile-dark h3{
-      color:#f3efdf;
+      color:#1a1a1a;
     }
 
     .mobile-dark h2{
@@ -644,7 +646,7 @@
     .mobile-dark li{
       font-size:12px;
       line-height:1.55;
-      color:#ddd6c4;
+      color:#333333;
     }
 
     .mobile-list{
@@ -654,7 +656,7 @@
 
     .mobile-gap-line{
       height:1px;
-      background:rgba(255,255,255,.10);
+      background:rgba(0,0,0,.10);
     }
 
     .mobile-image-card{
@@ -685,7 +687,7 @@
 
     .mobile-footer{
       background:#000;
-      color:var(--mobile-gold);
+      color:#c8c1a3;
       text-align:center;
       padding:26px 20px 34px;
       font-size:13px;
@@ -697,7 +699,7 @@
       body{
         min-width:0;
         overflow-x:hidden;
-        background:#000;
+        background:#ffffff;
       }
 
       .page{
@@ -872,26 +874,23 @@
       </nav>
 
       <main class="mobile-content">
-<section class="mobile-hero">
-  <div class="mobile-hero-image-wrap">
+        <section class="mobile-hero">
+          <div class="mobile-hero-image-wrap">
+            <img class="mobile-hero-image"
+                 src="assets/kmb_poster.png"
+                 alt="KMB recruitment campaign poster"
+                 style="
+                   width:70%;
+                   height:auto;
+                   display:block;
+                   margin:20px auto 6px;
+                 ">
+          </div>
+        </section>
 
-    <img class="mobile-hero-image"
-         src="assets/kmb_poster.png"
-         alt="KMB recruitment campaign poster"
-         style="
-           width:70%;
-           height:auto;
-           display:block;
-           margin:20px auto 6px;
-         ">
-
-  </div>
-</section>
-
-
-  <section class="mobile-white">
-  <h1 style="font-size:28px; line-height:1.08; margin-bottom:6px; color:#231f12;">KMB</h1>
-  <h2>Recruitment Campaign &amp; Outdoor Brand Application</h2>
+        <section class="mobile-white">
+          <h1 style="font-size:28px; line-height:1.08; margin-bottom:6px; color:#1a1a1a;">KMB</h1>
+          <h2>Recruitment Campaign &amp; Outdoor Brand Application</h2>
           <p style="margin-bottom:12px;">
             Developed a recruitment-focused campaign for KMB, translating a clear hiring message into high-visibility outdoor and transit environments.
           </p>
