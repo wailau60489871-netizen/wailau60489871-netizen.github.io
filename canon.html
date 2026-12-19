@@ -7,22 +7,22 @@
 
   <style>
     :root{
-      --bg:#1c1a00;
-      --text:#f3f0e6;
-      --muted:#d8d1b7;
-      --panel-border:rgba(188,178,110,.28);
+      --bg:#ffffff;
+      --text:#1a1a1a;
+      --muted:#555555;
+      --panel-border:rgba(0,0,0,.12);
       --menu-bg:rgba(8,8,8,.96);
-      --box-line:rgba(255,255,255,.58);
-      --bg-olive:rgba(40,38,5,.88);
-      --line:rgba(255,255,255,.18);
+      --box-line:rgba(0,0,0,.25);
+      --bg-olive:#ffffff;
+      --line:rgba(0,0,0,.12);
 
       --mobile-header-h:74px;
       --mobile-max-width:430px;
-      --mobile-gold:#9f9a67;
-      --mobile-white:#f4f1e8;
-      --mobile-dark:#171702;
-      --mobile-olive:#201f04;
-      --mobile-body:#2f2a22;
+      --mobile-gold:#ffffff;
+      --mobile-white:#ffffff;
+      --mobile-dark:#f7f7f7;
+      --mobile-olive:#f7f7f7;
+      --mobile-body:#333333;
     }
 
     *{
@@ -43,9 +43,7 @@
 
     body{
       min-height:100vh;
-      background:
-        linear-gradient(rgba(0,0,0,.58), rgba(0,0,0,.76)),
-        url("assets/hero-studio.png") center center / cover no-repeat fixed;
+      background:var(--bg);
     }
 
     a{
@@ -112,7 +110,7 @@
       place-items:center;
       font-weight:700;
       font-size:24px;
-      color:var(--text);
+      color:#f3f0e6;
       flex:0 0 auto;
     }
 
@@ -121,7 +119,7 @@
       gap:34px;
       align-items:center;
       font-weight:700;
-      color:var(--muted);
+      color:#c8c1a3;
       font-size:14px;
     }
 
@@ -134,7 +132,7 @@
     }
 
     .nav a:hover{
-      color:var(--text);
+      color:#ffffff;
     }
 
     .dropdown{
@@ -169,7 +167,7 @@
     .dropdown-menu a{
       display:block;
       padding:6px 0;
-      color:var(--muted);
+      color:#c8c1a3;
       font-size:14px;
       font-weight:700;
       transition:color .2s ease, transform .2s ease;
@@ -183,7 +181,7 @@
     }
 
     .dropdown-menu a:hover{
-      color:var(--text);
+      color:#ffffff;
       transform:translateX(4px);
     }
 
@@ -197,12 +195,12 @@
       gap:16px;
       font-size:12px;
       font-weight:700;
-      color:var(--muted);
+      color:#c8c1a3;
       white-space:nowrap;
     }
 
     .quick-links-inline a:hover{
-      color:var(--text);
+      color:#ffffff;
     }
 
     .site-title{
@@ -216,7 +214,7 @@
       font-size:13px;
       font-weight:800;
       letter-spacing:1px;
-      color:var(--text);
+      color:#f3f0e6;
     }
 
     .name-word{
@@ -225,7 +223,7 @@
       font-size:10px;
       font-weight:600;
       letter-spacing:.6px;
-      color:var(--muted);
+      color:#c8c1a3;
     }
 
     .canon-page{
@@ -257,6 +255,7 @@
       line-height:1.08;
       font-weight:700;
       margin:0 0 16px;
+      color:var(--text);
     }
 
     .info-left h2{
@@ -264,6 +263,7 @@
       line-height:1.28;
       font-weight:700;
       margin:0 0 20px;
+      color:var(--text);
     }
 
     .info-left p,
@@ -272,7 +272,7 @@
     .bottom-right li{
       font-size:14px;
       line-height:1.65;
-      color:var(--text);
+      color:var(--muted);
     }
 
     .info-left p{
@@ -281,7 +281,7 @@
     }
 
     .info-right{
-      border-left:4px solid rgba(255,255,255,.88);
+      border-left:4px solid rgba(0,0,0,.85);
       padding-left:24px;
       margin-top:4px;
     }
@@ -293,6 +293,7 @@
       line-height:1.2;
       font-weight:700;
       margin:0 0 14px;
+      color:var(--text);
     }
 
     .info-right ul,
@@ -334,7 +335,7 @@
     .bottom-divider{
       width:4px;
       height:190px;
-      background:rgba(255,255,255,.9);
+      background:rgba(0,0,0,.85);
       justify-self:center;
     }
 
@@ -360,7 +361,7 @@
     }
 
     .copyright{
-      color:var(--muted);
+      color:#c8c1a3;
       font-size:13px;
       line-height:1.4;
     }
@@ -372,7 +373,7 @@
       min-width:124px;
       height:40px;
       border:1px solid rgba(255,255,255,.28);
-      color:var(--text);
+      color:#f3f0e6;
       font-size:13px;
       font-weight:700;
       border-radius:999px;
@@ -392,14 +393,14 @@
       width:100%;
       max-width:100%;
       overflow:hidden;
-      background:#000;
+      background:#ffffff;
     }
 
     .mobile-shell{
       width:100%;
       max-width:var(--mobile-max-width);
       margin:0 auto;
-      background:#000;
+      background:#ffffff;
       min-height:100vh;
       position:relative;
       overflow:hidden;
@@ -538,49 +539,49 @@
 
     .mobile-content{
       padding-top:var(--mobile-header-h);
-      background:#000;
+      background:#ffffff;
     }
 
-.mobile-hero-image-wrap{
-  overflow:hidden;
-  background:var(--mobile-olive);
-  padding:18px 0 10px;
-}
+    .mobile-hero-image-wrap{
+      overflow:hidden;
+      background:var(--mobile-olive);
+      padding:18px 0 10px;
+    }
 
-.mobile-hero-image{
-  width:86%;
-  height:auto;
-  display:block;
-  margin:0 auto;
-}
+    .mobile-hero-image{
+      width:86%;
+      height:auto;
+      display:block;
+      margin:0 auto;
+    }
 
-.mobile-hero-overlay{
-  display:none;
-}
+    .mobile-hero-overlay{
+      display:none;
+    }
 
-.mobile-hero-copy{
-  position:static;
-  max-width:none;
-  padding:8px 20px 18px;
-  background:var(--mobile-olive);
-}
+    .mobile-hero-copy{
+      position:static;
+      max-width:none;
+      padding:8px 20px 18px;
+      background:var(--mobile-olive);
+    }
 
-.mobile-hero-copy h1{
-  font-size:28px;
-  line-height:1.08;
-  font-weight:700;
-  color:#f5f2ea;
-  margin:0 0 8px 0;
-  text-shadow:none;
-}
+    .mobile-hero-copy h1{
+      font-size:28px;
+      line-height:1.08;
+      font-weight:700;
+      color:#1a1a1a;
+      margin:0 0 8px 0;
+      text-shadow:none;
+    }
 
-.mobile-hero-copy p{
-  font-size:12px;
-  line-height:1.5;
-  color:rgba(245,242,234,0.88);
-  margin:0;
-  text-shadow:none;
-}
+    .mobile-hero-copy p{
+      font-size:12px;
+      line-height:1.5;
+      color:#555555;
+      margin:0;
+      text-shadow:none;
+    }
 
     .mobile-white{
       background:var(--mobile-white);
@@ -592,7 +593,7 @@
       font-size:26px;
       line-height:1.06;
       margin-bottom:8px;
-      color:#231f12;
+      color:#1a1a1a;
       font-weight:700;
       letter-spacing:-0.2px;
     }
@@ -601,7 +602,7 @@
       font-size:14px;
       line-height:1.3;
       margin-bottom:10px;
-      color:#6c644b;
+      color:#555555;
       font-weight:700;
     }
 
@@ -619,7 +620,7 @@
 
     .mobile-dark h2,
     .mobile-dark h3{
-      color:#f3efdf;
+      color:#1a1a1a;
     }
 
     .mobile-dark h2{
@@ -641,7 +642,7 @@
     .mobile-dark li{
       font-size:12px;
       line-height:1.55;
-      color:#ddd6c4;
+      color:#333333;
     }
 
     .mobile-image-card{
@@ -662,7 +663,7 @@
 
     .mobile-gap-line{
       height:1px;
-      background:rgba(255,255,255,.10);
+      background:rgba(0,0,0,.10);
     }
 
     .mobile-two-image{
@@ -681,7 +682,7 @@
 
     .mobile-footer{
       background:#000;
-      color:var(--mobile-gold);
+      color:#c8c1a3;
       text-align:center;
       padding:26px 20px 34px;
       font-size:13px;
@@ -693,7 +694,7 @@
       body{
         min-width:0;
         overflow-x:hidden;
-        background:#000;
+        background:#ffffff;
       }
 
       .page{
@@ -870,16 +871,16 @@
 
       <main class="mobile-content">
 
-     <section class="mobile-hero">
-  <div class="mobile-hero-image-wrap">
-    <img class="mobile-hero-image" src="assets/canon_-poster.png" alt="Canon retail campaign and POP design">
-  </div>
+        <section class="mobile-hero">
+          <div class="mobile-hero-image-wrap">
+            <img class="mobile-hero-image" src="assets/canon_-poster.png" alt="Canon retail campaign and POP design">
+          </div>
 
-  <div class="mobile-hero-copy">
-    <h1>Canon</h1>
-    <p>Retail campaign, POP design, catalogue structure and print-ready marketing collateral.</p>
-  </div>
-</section>
+          <div class="mobile-hero-copy">
+            <h1>Canon</h1>
+            <p>Retail campaign, POP design, catalogue structure and print-ready marketing collateral.</p>
+          </div>
+        </section>
 
         <section class="mobile-white">
           <h2>Retail Campaign &amp; POP Design</h2>
